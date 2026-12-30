@@ -1,2 +1,2 @@
-# second-brain
-Home page and privacy policy for Second Brain
+# digitalbrain
+Home page and privacy policy for digitalbrain
